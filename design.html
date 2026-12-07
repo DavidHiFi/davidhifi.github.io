@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DavidHiFi Design: the look behind every theme</title>
+<meta name="description" content="The design system behind every DavidHiFi theme and app: one calm dark look, Catppuccin Mocha colours, real frosted glass, and the rules that keep every app, mod and page consistent.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DavidHiFi">
+<meta property="og:url" content="https://davidhifi.github.io/design.html">
+<meta property="og:title" content="DavidHiFi Design: the look behind every theme">
+<meta property="og:description" content="One calm dark look across every app: the palette, the glass, the edges, the motion, and the rules that keep it all consistent.">
+<meta name="theme-color" content="#11111b">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://davidhifi.github.io/design.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/ibm-plex-sans.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/fira-code.woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<style>
+/* design page only */
+.rules { display: grid; gap: 14px; counter-reset: rule; }
+.rule { position: relative; padding: 22px 24px 20px 64px; border-radius: var(--r-lg); background: var(--panel); box-shadow: inset 0 0 0 2px var(--s1); }
+.rule::before { counter-increment: rule; content: counter(rule, decimal-leading-zero); position: absolute; left: 20px; top: 20px; font: 600 14px/1 var(--display); color: var(--crust); background: var(--grad); padding: 6px 8px; border-radius: 8px; }
+.rule h3 { font-size: 18px; margin-bottom: 6px; }
+.rule p { color: var(--sub0); font-size: 16px; }
+.demo-row { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 24px; }
+.demo { display: grid; place-items: center; gap: 10px; padding: 28px 20px; border-radius: var(--r-lg); background: var(--mantle); box-shadow: inset 0 0 0 2px var(--s1); }
+.demo small { color: var(--sub0); font-size: 13px; }
+.edge-rest { width: 100%; height: 56px; border-radius: 12px; background: var(--base); box-shadow: inset 0 0 0 2px var(--s1); }
+.edge-hover { width: 100%; height: 56px; border-radius: 12px; border: 2px solid transparent;
+  background: var(--base) padding-box, var(--grad) border-box; }
+.glass-demo { width: 100%; height: 120px; border-radius: 12px; background: rgb(30 30 46 / .48); -webkit-backdrop-filter: blur(20px) saturate(1.25); backdrop-filter: blur(20px) saturate(1.25); box-shadow: inset 0 0 0 2px var(--s1); display: grid; place-items: center; color: var(--sub1); font: 500 13px/1 var(--display); }
+.swatches--full li::before { width: 64px; }
+.type-demo { display: grid; gap: 14px; }
+.type-demo .t1 { font: 500 30px/1.1 var(--display); letter-spacing: -.03em; }
+.type-demo .t2 { font: 500 20px/1.2 var(--display); font-variant-numeric: tabular-nums; }
+.type-demo .t3 { font: 400 16px/1.5 var(--body); color: var(--sub0); }
+.type-demo .t4 { font: 400 14px/1.5 var(--body); color: var(--sub0); }
+.motion-demo { display: flex; flex-wrap: wrap; gap: 12px; }
+.chip { padding: 8px 14px; border: 2px solid transparent; border-radius: 999px; font: 500 13px/1 var(--display); color: var(--sub1); background: rgb(49 50 68 / .7) padding-box, var(--s1) border-box; }
+.chip:hover { background: rgb(49 50 68 / .7) padding-box, var(--grad) border-box; }
+.design-hero { text-align: center; }
+.design-hero h1 { font-size: clamp(34px, 5vw, 62px); max-width: 24ch; margin-inline: auto; text-wrap: balance; }
+.design-hero .lead { margin: 22px auto 0; }
+@media (max-width: 960px) { .demo-row { grid-template-columns: minmax(0,1fr); } .swatches--full li::before { width: 100%; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" data-nav>
+  <div class="wrap nav__bar">
+    <a class="logo" href="index.html" aria-label="DavidHiFi, back to the home page"><span class="logo__mark" aria-hidden="true"></span>DavidHiFi</a>
+    <nav class="nav__links" id="nav-links" aria-label="Main">
+      <a href="#palette">Palette</a>
+      <a href="#edges">Edges</a>
+      <a href="#glass">Glass</a>
+      <a href="#motion">Motion</a>
+      <a href="#rules">The rules</a>
+    </nav>
+    <div class="nav__end">
+      <a class="icon-link" href="https://github.com/DavidHiFi" aria-label="DavidHiFi on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.83-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+      <a class="btn btn--ghost btn--sm" href="index.html">Back to themes</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero design-hero" id="top">
+    <div class="wrap hero__text">
+      <h1>Every app, <span class="grad">one calm dark look.</span></h1>
+      <p class="lead">This is the design system behind every DavidHiFi theme, app and mod: the palette, the glass, the edges, the motion, and the rules that keep a dozen different programs feeling like one desktop.</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="#rules">Read the rules</a>
+        <a class="btn btn--ghost" href="index.html">See the themes</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="palette" aria-labelledby="palette-title">
+    <div class="wrap">
+      <header class="section__head">
+        <h2 id="palette-title">One palette, everywhere</h2>
+        <p class="lead">Catppuccin Mocha, with blue as the main accent and mauve for anything active. Nothing outside these swatches ships unless it carries meaning, like a red error.</p>
+      </header>
+      <ul class="swatches swatches--full" aria-label="The main Mocha colours">
+        <li style="--c:#11111b"><span>Crust</span></li>
+        <li style="--c:#181825"><span>Mantle</span></li>
+        <li style="--c:#1e1e2e"><span>Base</span></li>
+        <li style="--c:#313244"><span>Surface 0</span></li>
+        <li style="--c:#45475a"><span>Surface 1</span></li>
+        <li style="--c:#585b70"><span>Surface 2</span></li>
+        <li style="--c:#cdd6f4"><span>Text</span></li>
+        <li style="--c:#a6adc8"><span>Subtext</span></li>
+        <li style="--c:#89b4fa"><span>Blue</span></li>
+        <li style="--c:#cba6f7"><span>Mauve</span></li>
+        <li style="--c:#a6e3a1"><span>Green</span></li>
+        <li style="--c:#f9e2af"><span>Yellow</span></li>
+        <li style="--c:#fab387"><span>Peach</span></li>
+        <li style="--c:#f38ba8"><span>Red</span></li>
+      </ul>
+      <div class="type-demo" style="margin-top:40px">
+        <div class="t1">Fira Code for headings and numbers</div>
+        <div class="t2">12,345 files &middot; 98.7 MB &middot; 3:42</div>
+        <div class="t3">IBM Plex Sans for reading. Body text stays at easy-reading contrast or better, and never shrinks to fit: the box grows instead.</div>
+        <div class="t4">Numbers that tick line up in columns, and headings never leave one word alone. Fira Code for everything we draw; IBM Plex Sans only for long reading like this page.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="edges" aria-labelledby="edges-title">
+    <div class="wrap">
+      <header class="section__head">
+        <h2 id="edges-title">Edges carry the state</h2>
+        <p class="lead">Everything you can click or drag rests on a quiet grey edge. Point at it, and the same edge turns blue to mauve. Fills never change on hover and edges keep their width, so nothing jumps.</p>
+      </header>
+      <div class="demo-row">
+        <div class="demo">
+          <div class="edge-rest" role="img" aria-label="A resting edge, two pixels of quiet grey"></div>
+          <small>Resting: 2px Surface 1</small>
+        </div>
+        <div class="demo">
+          <div class="edge-hover" role="img" aria-label="A hovered edge, two pixels of blue to mauve gradient"></div>
+          <small>Hovered: 2px blue to mauve</small>
+        </div>
+        <div class="demo">
+          <button class="btn btn--ghost" type="button">A real button</button>
+          <small>Same rule, on a control</small>
+        </div>
+      </div>
+      <p class="lead" style="margin-top:24px">One edge owner per box: never two borders stacked, never a hover pill inside an already-edged card. Chips, counters, badges and tags get the same edge as cards, so nothing looks unfinished.</p>
+    </div>
+  </section>
+
+  <section class="section" id="glass" aria-labelledby="glass-title">
+    <div class="wrap">
+      <header class="section__head">
+        <h2 id="glass-title">Real frost, never plain see-through</h2>
+        <p class="lead">A floating panel blurs what is behind it, always. If blur cannot render there, the panel goes solid dark instead. A panel that only fades, with no blur, is not finished.</p>
+      </header>
+      <div class="demo-row" style="grid-template-columns: repeat(2, minmax(0,1fr))">
+        <div class="demo" style="background: linear-gradient(135deg, rgb(137 180 250 / .35), rgb(203 166 247 / .35)), var(--crust)">
+          <div class="glass-demo">Frosted panel over busy colour</div>
+          <small>The house glass: dark tint, real blur</small>
+        </div>
+        <div class="demo">
+          <div class="glass-demo" style="background: rgb(24 24 37 / 1); backdrop-filter: none; -webkit-backdrop-filter: none;">Solid fallback</div>
+          <small>No blur possible? Solid dark, still edged</small>
+        </div>
+      </div>
+      <p class="lead" style="margin-top:24px">Menus, dropdowns, toasts and dialogs get this treatment in every app we can change, and a window is one sheet: its title bar carries the same glass as the body below, with no seam between them. Menus keep a submenu open while you travel to it, and a delete offers Undo instead of a confirm box, unless it cannot be undone.</p>
+    </div>
+  </section>
+
+  <section class="section" id="motion" aria-labelledby="motion-title">
+    <div class="wrap">
+      <header class="section__head">
+        <h2 id="motion-title">Motion you set yourself</h2>
+        <p class="lead">Every window, menu and pop-up opens and closes with an animation you can turn off, restyle or speed up. Short and eased, on the graphics card, and it stays still for people who turn motion off in Windows.</p>
+      </header>
+      <div class="motion-demo">
+        <span class="chip">Fade + slide (default)</span>
+        <span class="chip">Pure fade</span>
+        <span class="chip">Pop scale + fade</span>
+        <span class="chip">Slide only</span>
+        <span class="chip">Off</span>
+      </div>
+      <p class="lead" style="margin-top:24px">Hover and press transitions run about 150 milliseconds. Entrances happen once, then the page is still. Loading shows a quiet skeleton, not a spinner, and every motion can reverse mid-flight, never restart.</p>
+    </div>
+  </section>
+
+  <section class="section" id="settings" aria-labelledby="settings-title">
+    <div class="wrap">
+      <header class="section-head">
+        <h2 id="settings-title">Settings windows</h2>
+        <p class="lead">Settings pages go back and forward, fill the window in fluid columns, and show an icon beside anything they name. Your profile and the sponsor link appear once each, never in every tab. "Apply changes straight away" is there but off, and even with it on, anything that deletes, resets or turns off protection still waits for a press.</p>
+      </header>
+    </div>
+  </section>
+
+  <section class="section" id="rules" aria-labelledby="rules-title">
+    <div class="wrap">
+      <header class="section__head">
+        <h2 id="rules-title">The rules</h2>
+        <p class="lead">The short version of how every DavidHiFi theme, app and mod gets built and checked. The same rules run on the desktop, in games, on the TV and on this site.</p>
+      </header>
+      <div class="rules">
+        <div class="rule"><h3>One look, no taste calls</h3><p>Every surface follows this system. An agent never invents its own style, and a theme change covers every part of the app in one pass, down to tooltips and scrollbars.</p></div>
+        <div class="rule"><h3>Dark, always, on purpose</h3><p>Dark mode is pinned. Nothing follows the system and flips itself light.</p></div>
+        <div class="rule"><h3>Nothing left stock</h3><p>Stock grey buttons, default icons, plain corners: none of it survives a pass. Once we touch a surface, we finish it.</p></div>
+        <div class="rule"><h3>Complete every time</h3><p>Settings are remembered, keyboard and right-click work, empty and broken states say what happened, and nothing ships half-wired. A missing feature counts as a bug.</p></div>
+        <div class="rule"><h3>Checked on the real thing</h3><p>Work is proven on the live app with captures and recordings, not in theory. Anything not checked is listed as unchecked, never claimed.</p></div>
+        <div class="rule"><h3>Free, and yours</h3><p>Everything here is free and open on GitHub, built for one Windows PC and shared because it works.</p></div>
+      </div>
+      <div class="palette" style="margin-top:40px">
+        <div>
+          <h3>Use this look yourself</h3>
+          <p>Every theme on <a class="link" href="index.html">the themes page</a> follows this system, and each one's GitHub page has the files and the setup steps.</p>
+        </div>
+        <ul class="swatches" aria-label="The main Mocha colours">
+          <li style="--c:#11111b"><span>Crust</span></li>
+          <li style="--c:#1e1e2e"><span>Base</span></li>
+          <li style="--c:#89b4fa"><span>Blue</span></li>
+          <li style="--c:#cba6f7"><span>Mauve</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about">
+        <img class="about__pic" src="img/avatar.webp" width="96" height="96" loading="lazy" decoding="async" alt="DavidHiFi's profile picture, a silhouette against a blue and purple sky">
+        <div>
+          <h2 id="about-title">About</h2>
+          <p>I'm DavidHiFi. These rules came out of years of restyling my own desktop: every app I touch ends up in this same look, and this page is the reference I hold them to.</p>
+          <p class="about__facts">On GitHub since 2022 &middot; <a class="link" href="index.html">See the themes</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__bar">
+    <a class="logo" href="index.html"><span class="logo__mark" aria-hidden="true"></span>DavidHiFi</a>
+    <nav class="footer__links" aria-label="Elsewhere"><a href="index.html">Themes</a><a href="https://github.com/DavidHiFi">GitHub</a><a href="https://ko-fi.com/davidhifi">Ko-fi</a></nav>
+    <p class="footer__legal">&copy; DavidHiFi &middot; Colours by <a href="https://catppuccin.com">Catppuccin</a></p>
+  </div>
+</footer>
+</body>
+</html>
