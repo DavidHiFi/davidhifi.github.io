@@ -7,7 +7,7 @@
 <h6>
   <a href="https://davidhifi.github.io">The site</a>
   ·
-  <a href="#install">Run a copy</a>
+  <a href="#run-a-copy">Run a copy</a>
   ·
   <a href="https://discord.gg/PETWgTfS9x">Discord</a>
 </h6>
@@ -26,7 +26,7 @@
 
 <p>One page with every theme, how to install it, and links to the rest of my work. Plain HTML, CSS and JavaScript, served by GitHub Pages with no build step.</p>
 
-<a href="#install"><img src="https://img.shields.io/badge/install-run%20your%20own%20copy-a6e3a1?style=for-the-badge&colorA=313244&logo=github&logoColor=cdd6f4" alt="Install: run your own copy" height="40"></a>
+<a href="#run-a-copy"><img src="https://img.shields.io/badge/install-run%20your%20own%20copy-a6e3a1?style=for-the-badge&colorA=313244&logo=github&logoColor=cdd6f4" alt="Install: run your own copy" height="40"></a>
 <a href="https://discord.gg/PETWgTfS9x"><img src="https://img.shields.io/badge/join%20the%20discord-Davey%20Jones'%20Locker-b4befe?style=for-the-badge&colorA=313244&logo=discord&logoColor=cdd6f4" alt="Join the Discord server" height="40"></a>
 
 <br><br>
