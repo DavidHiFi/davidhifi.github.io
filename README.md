@@ -47,7 +47,7 @@ To run a copy on your own PC:
 
 ## Features
 
-- MochaCord, MochaSteam, MochaTidal and T3 Code Enhanced, each with a picture and install steps.
+- MochaCord, MochaSteam and MochaTidal, each with a picture and install steps.
 - A copy button for the MochaCord link.
 - HaloCord for Sunbird, the Windows 11 mods, FreeDictate and my other projects.
 - Each card shows when its repo last changed, read from GitHub on every visit.
