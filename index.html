@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>DavidHiFi: Catppuccin Mocha themes for Discord, Steam and TIDAL</title>
-<meta name="description" content="Free dark themes for Discord, Steam and TIDAL, all in the same Catppuccin Mocha colours. Plus Discord plugins, Windows 11 mods and apps, and Call of Duty mod tools.">
+<title>DavidHiFi | Discord, Windows and game projects</title>
+<meta name="description" content="HaloCord Phoenix, dark themes for Discord, Steam and TIDAL, and free tools for Windows and Call of Duty.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DavidHiFi">
 <meta property="og:url" content="https://davidhifi.github.io/">
-<meta property="og:title" content="DavidHiFi: Catppuccin Mocha themes and Windows tools">
-<meta property="og:description" content="Free dark themes for Discord, Steam and TIDAL, all in the same calm colours.">
-<meta property="og:image" content="https://davidhifi.github.io/share.jpg">
+<meta property="og:title" content="DavidHiFi | Discord, Windows and game projects">
+<meta property="og:description" content="HaloCord Phoenix, dark themes, Windows apps and game mods.">
+<meta property="og:image" content="https://davidhifi.github.io/share.jpg?v=portfolio-20261220">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The DavidHiFi home page, with Discord in the MochaCord theme.">
+<meta property="og:image:alt" content="The DavidHiFi home page showing HaloCord Phoenix and its Windows Setup.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#11111b">
 <meta name="color-scheme" content="dark">
@@ -22,132 +22,196 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/ibm-plex-sans.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/fira-code.woff2" crossorigin>
-<link rel="preload" as="image" href="img/mochacord-1600.webp" imagesrcset="img/mochacord-640.webp 640w, img/mochacord-1600.webp 1600w" imagesizes="(min-width: 1200px) 1120px, 94vw" fetchpriority="high">
-<link rel="stylesheet" href="assets/site.css">
-<script src="assets/site.js" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=portfolio-20261220">
+<script src="assets/site.js?v=portfolio-20261220" defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"DavidHiFi","url":"https://davidhifi.github.io/"},{"@type":"Person","name":"DavidHiFi","url":"https://davidhifi.github.io/","image":"https://davidhifi.github.io/img/avatar.webp","sameAs":["https://github.com/DavidHiFi","https://ko-fi.com/davidhifi"]}]}</script>
 </head>
-<body>
+<body class="portfolio">
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav" data-nav>
   <div class="wrap nav__bar">
     <a class="logo" href="#top" aria-label="DavidHiFi, back to top"><span class="logo__mark" aria-hidden="true"></span>DavidHiFi</a>
     <nav class="nav__links" id="nav-links" aria-label="Main">
+      <a href="#halocord">HaloCord</a>
       <a href="#themes">Themes</a>
-      <a href="#install">Install</a>
-      <a href="#projects">Projects</a>
+      <a href="#windows">Windows</a>
+      <a href="#games">Games</a>
       <a href="design.html">Design</a>
-      <a href="#questions">Questions</a>
     </nav>
     <div class="nav__end">
       <a class="icon-link" href="https://github.com/DavidHiFi" aria-label="DavidHiFi on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.83-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
-      <a class="btn btn--ghost btn--sm" href="https://ko-fi.com/davidhifi">Ko-fi</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span></button>
     </div>
   </div>
 </header>
 
 <main id="main">
-  <section class="hero" id="top" aria-labelledby="hero-title">
-    <div class="wrap hero__text">
-      <h1 id="hero-title">Your everyday apps, <span class="grad">in one calm dark look.</span></h1>
-      <p class="lead">Free themes for Discord, Steam and TIDAL. They share the same Catppuccin Mocha colours, so every app looks like part of one desktop.</p>
-      <div class="actions">
-        <a class="btn btn--primary" href="#themes">See the themes</a>
-        <a class="btn btn--ghost" href="https://github.com/DavidHiFi">View on GitHub</a>
-      </div>
+  <div class="wrap" id="top">
+    <div class="intro">
+      <h1>Discord mods, Windows tools and dark themes</h1>
+      <p>Free apps, themes and game mods I make for the stuff I use every day.</p>
     </div>
-    <div class="wrap">
-      <div class="hero__stack">
-      <img class="hero__back hero__back--l" src="img/mochasteam-640.webp" width="640" height="363" alt="" decoding="async">
-      <img class="hero__back hero__back--r" src="img/mochatidal-640.webp" width="640" height="348" alt="" decoding="async">
-      <figure class="hero__shot">
-        <img src="img/mochacord-1600.webp" srcset="img/mochacord-640.webp 640w, img/mochacord-1600.webp 1600w" sizes="(min-width: 1200px) 1120px, 94vw" width="1600" height="900" alt="Discord with the MochaCord theme: dark blue-grey panels, rounded corners and a soft blue Add Friend button" fetchpriority="high">
+
+    <section class="feature" id="halocord" aria-labelledby="halocord-title">
+      <div class="feature__body">
+        <img class="feature__icon" src="img/halocord-phoenix-icon.png" width="64" height="64" alt="">
+        <h2 id="halocord-title">HaloCord Phoenix</h2>
+        <p>Add plugins and themes to Discord Phoenix on Windows. Find drafts you left behind, give voice calls bigger tiles and see your Discord Quests in one place.</p>
+        <div class="feature__actions">
+          <a class="btn btn--primary" href="https://github.com/DavidHiFi/HaloCordPhoenix">View HaloCord</a>
+          <a class="link" href="https://github.com/DavidHiFi/HaloCord-Discord-Phoenix">Browse plugins</a>
+        </div>
+      </div>
+      <figure class="feature__preview">
+        <img src="img/halocord-phoenix-setup-694.webp" width="694" height="458" fetchpriority="high" alt="HaloCord Phoenix Setup showing Stable, Nightly and Developer update channels">
+        <figcaption>HaloCord Phoenix Setup on Windows</figcaption>
       </figure>
-      </div>
-    </div>
-  </section>
+    </section>
+  </div>
 
   <section class="section" id="themes" aria-labelledby="themes-title">
     <div class="wrap">
       <header class="section__head">
         <h2 id="themes-title">Themes</h2>
-        <p class="lead">Pick one or use all three. Each card says what you need first.</p>
+        <p class="lead">Catppuccin Mocha colours for Discord, Steam and TIDAL.</p>
       </header>
 
       <div class="cards cards--themes">
         <article class="card" id="mochacord">
-          <div class="card__media card__media--panel"><img src="img/mochacord-close-1200.webp" srcset="img/mochacord-close-640.webp 640w, img/mochacord-close-1200.webp 1200w" sizes="(min-width: 960px) 480px, 80vw" width="1200" height="440" loading="lazy" decoding="async" alt="Close-up of MochaCord: the Add Friend box and the Active Now panel, with rounded frosted panels and soft blue buttons"></div>
+          <div class="card__media"><img src="img/mochacord-1600.webp" srcset="img/mochacord-640.webp 640w, img/mochacord-1600.webp 1600w" sizes="(min-width: 1060px) 380px, (min-width: 760px) 46vw, 92vw" width="1600" height="900" loading="lazy" decoding="async" alt="The Discord Friends page with MochaCord’s dark panels and blue Add Friend button"></div>
           <div class="card__body">
             <div class="card__title"><h3>MochaCord</h3><span class="tag">Discord</span></div>
-            <p>Frosted glass panels and rounded corners on every part of Discord.</p>
-            <p class="needs"><span>Needs</span> TestCord, Vencord or Equicord</p>
+            <p>Dark panels, rounded corners and soft blue buttons for Discord.</p>
+            <p class="needs"><span>Requires</span> TestCord, Vencord or Equicord</p>
             <p class="updated" data-repo="MochaCord-Theme" hidden></p>
-            <div class="card__actions"><a class="btn btn--primary btn--sm" href="#install-cord">How to install</a><a class="link" href="https://github.com/DavidHiFi/MochaCord-Theme">On GitHub</a></div>
+            <div class="card__actions"><a class="btn btn--primary btn--sm" href="#install-cord" aria-label="How to install MochaCord">How to install</a><a class="link" href="https://github.com/DavidHiFi/MochaCord-Theme" aria-label="MochaCord on GitHub">On GitHub</a></div>
           </div>
         </article>
 
         <article class="card" id="mochasteam">
-          <div class="card__media"><img src="img/mochasteam-1600.webp" srcset="img/mochasteam-640.webp 640w, img/mochasteam-1600.webp 1600w" sizes="(min-width: 960px) 560px, 92vw" width="1600" height="907" loading="lazy" decoding="async" alt="Steam's game library with MochaSteam"></div>
+          <div class="card__media"><img src="img/mochasteam-library-1200.webp" srcset="img/mochasteam-library-640.webp 640w, img/mochasteam-library-1200.webp 1200w" sizes="(min-width: 1060px) 380px, (min-width: 760px) 46vw, 92vw" width="1200" height="629" loading="lazy" decoding="async" alt="Steam's game library with MochaSteam"></div>
           <div class="card__body">
             <div class="card__title"><h3>MochaSteam</h3><span class="tag">Steam</span></div>
-            <p>Frosted menus and real Windows 11 blur behind your library, with blue-to-mauve progress bars and download-page accents. Comes with a desktop fixes plugin and a one-step setup. Built on SpaceTheme by SpaceEnergy.</p>
-            <p class="needs"><span>Needs</span> Millennium</p>
+            <p>Frosted menus and blue and purple download bars for Steam. Based on SpaceTheme by SpaceEnergy.</p>
+            <p class="needs"><span>Requires</span> Millennium</p>
             <p class="updated" data-repo="MochaSteam" hidden></p>
-            <div class="card__actions"><a class="btn btn--primary btn--sm" href="#install-steam">How to install</a><a class="link" href="https://github.com/DavidHiFi/MochaSteam">On GitHub</a></div>
+            <div class="card__actions"><a class="btn btn--primary btn--sm" href="#install-steam" aria-label="How to install MochaSteam">How to install</a><a class="link" href="https://github.com/DavidHiFi/MochaSteam" aria-label="MochaSteam on GitHub">On GitHub</a></div>
           </div>
         </article>
 
         <article class="card" id="mochatidal">
-          <div class="card__media"><img src="img/mochatidal-1600.webp" srcset="img/mochatidal-640.webp 640w, img/mochatidal-1600.webp 1600w" sizes="(min-width: 960px) 560px, 92vw" width="1600" height="869" loading="lazy" decoding="async" alt="An album page in TIDAL with MochaTidal"></div>
+          <div class="card__media"><img src="img/mochatidal-album-1200.webp" srcset="img/mochatidal-album-640.webp 640w, img/mochatidal-album-1200.webp 1200w" sizes="(min-width: 1060px) 380px, (min-width: 760px) 46vw, 92vw" width="1200" height="652" loading="lazy" decoding="async" alt="An album page in TIDAL with MochaTidal"></div>
           <div class="card__body">
             <div class="card__title"><h3>MochaTidal</h3><span class="tag">TIDAL</span></div>
-            <p>Mocha colours for the TIDAL desktop app, with a frosted player bar.</p>
-            <p class="needs"><span>Needs</span> TidaLuna and its Themer plugin</p>
+            <p>Dark pages and a frosted player bar for TIDAL.</p>
+            <p class="needs"><span>Requires</span> TidaLuna and its Themer plugin</p>
             <p class="updated" data-repo="MochaTidal" hidden></p>
-            <div class="card__actions"><a class="btn btn--primary btn--sm" href="#install-tidal">How to install</a><a class="link" href="https://github.com/DavidHiFi/MochaTidal">On GitHub</a></div>
+            <div class="card__actions"><a class="btn btn--primary btn--sm" href="#install-tidal" aria-label="How to install MochaTidal">How to install</a><a class="link" href="https://github.com/DavidHiFi/MochaTidal" aria-label="MochaTidal on GitHub">On GitHub</a></div>
           </div>
         </article>
-
-      </div>
-
-      <div class="palette" aria-labelledby="palette-title">
-        <div>
-          <h3 id="palette-title">Same colours everywhere</h3>
-          <p>All three use <a class="link" href="https://catppuccin.com/palette/">Catppuccin Mocha</a>, a popular dark palette, so they also match other Catppuccin themes you might use.</p>
-        </div>
-        <ul class="swatches" aria-label="The main Mocha colours">
-          <li style="--c:#11111b"><span>Crust</span></li>
-          <li style="--c:#1e1e2e"><span>Base</span></li>
-          <li style="--c:#313244"><span>Surface</span></li>
-          <li style="--c:#cdd6f4"><span>Text</span></li>
-          <li style="--c:#89b4fa"><span>Blue</span></li>
-          <li style="--c:#cba6f7"><span>Mauve</span></li>
-        </ul>
       </div>
     </div>
   </section>
 
+  <div id="projects">
+    <section class="section" id="windows" aria-labelledby="windows-title">
+      <div class="wrap">
+        <header class="section__head">
+          <h2 id="windows-title">Windows apps and mods</h2>
+        </header>
+
+        <div class="cards cards--projects">
+          <article class="card" id="windhawk">
+            <div class="card__media"><img src="img/windhawk-styler-1200.webp" srcset="img/windhawk-styler-640.webp 640w, img/windhawk-styler-1200.webp 1200w" sizes="(min-width: 1060px) 380px, (min-width: 760px) 46vw, 92vw" width="1200" height="643" loading="lazy" decoding="async" alt="Windhawk Enhanced Styler showing installed and featured mods"></div>
+            <div class="card__body">
+              <h3>Windhawk mods</h3>
+              <p>Change the taskbar, File Explorer and window borders in Windows 11. Open the Extra tab in Windhawk Enhanced Styler to install and update the mods.</p>
+              <p class="updated" data-repo="davidhifi-windhawk-mods" hidden></p>
+              <a class="more" href="https://github.com/DavidHiFi/davidhifi-windhawk-mods">Browse Windhawk mods</a>
+            </div>
+          </article>
+
+          <article class="card" id="download-manager">
+            <div class="card__media"><img src="img/seamless-download-manager-1024.webp" srcset="img/seamless-download-manager-640.webp 640w, img/seamless-download-manager-1024.webp 1024w" sizes="(min-width: 1060px) 380px, (min-width: 760px) 46vw, 92vw" width="1024" height="720" loading="lazy" decoding="async" alt="Seamless Download Manager with active and finished downloads"></div>
+            <div class="card__body">
+              <h3>Seamless Download Manager</h3>
+              <p>Send downloads from your browser, pause and resume big files, and unpack archives when they finish.</p>
+              <p class="updated" data-repo="seamless-download-manager" hidden></p>
+              <a class="more" href="https://github.com/DavidHiFi/seamless-download-manager">View Download Manager</a>
+            </div>
+          </article>
+
+          <article class="card" id="music-player">
+            <div class="card__media"><img src="img/seamless-music-player-1200.webp" srcset="img/seamless-music-player-640.webp 640w, img/seamless-music-player-1200.webp 1200w" sizes="(min-width: 1060px) 380px, (min-width: 760px) 46vw, 92vw" width="1200" height="646" loading="lazy" decoding="async" alt="Seamless Music Player showing songs and playback controls"></div>
+            <div class="card__body">
+              <h3>Seamless Music Player</h3>
+              <p>Play music from your Windows library, make playlists and follow lyrics in time with the song.</p>
+              <p class="updated" data-repo="seamless-music-player" hidden></p>
+              <a class="more" href="https://github.com/DavidHiFi/seamless-music-player">View Music Player</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="games" aria-labelledby="games-title">
+      <div class="wrap">
+        <header class="section__head">
+          <h2 id="games-title">Games and Steam</h2>
+        </header>
+
+        <div class="cards">
+          <article class="card" id="blutac">
+            <div class="card__media"><img src="img/blutac-workshop-1180.webp" srcset="img/blutac-workshop-640.webp 640w, img/blutac-workshop-1180.webp 1180w" sizes="(min-width: 760px) 46vw, 92vw" width="1180" height="720" loading="lazy" decoding="async" alt="Blutac Launcher’s Workshop showing Call of Duty mods you can install"></div>
+            <div class="card__body">
+              <h3>Blutac Launcher</h3>
+              <p>Install and update Call of Duty mods for Plutonium, then launch them from the same window. Includes LAN play.</p>
+              <p class="updated" data-repo="Blutac-Launcher" hidden></p>
+              <a class="more" href="https://github.com/DavidHiFi/Blutac-Launcher">View Blutac Launcher</a>
+            </div>
+          </article>
+
+          <div class="project-list">
+            <article class="card" id="lua-tools">
+              <div class="card__body">
+                <h3>Lua Tools Collection</h3>
+                <p>Groups Steam games that already have a Lua Tools script into one collection so you can find them again. Requires Millennium.</p>
+                <p class="updated" data-repo="luatools-collection" hidden></p>
+                <a class="more" href="https://github.com/DavidHiFi/luatools-collection">View Lua Tools Collection</a>
+              </div>
+            </article>
+            <div class="earlier">
+              <h3>Earlier projects</h3>
+              <p><a class="link" href="https://github.com/DavidHiFi/T6-QoL">Quality Of Life</a> adds weapons and an in-game settings menu to Black Ops II Zombies on Plutonium.</p>
+              <p><a class="link" href="https://github.com/DavidHiFi/freedictate">FreeDictate</a> turns speech into text on Windows. Dictation work now continues in Seamless Dictate with the <a class="link" href="#windhawk">Windhawk mods</a>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
   <section class="section" id="install" aria-labelledby="install-title">
     <div class="wrap">
       <header class="section__head">
-        <h2 id="install-title">Install</h2>
-        <p class="lead">Each app loads themes its own way. These are the short versions, and each GitHub page has the full guide.</p>
+        <h2 id="install-title">Install a theme</h2>
       </header>
 
       <div class="steps">
         <article class="step" id="install-cord">
           <h3>MochaCord <span class="muted">for Discord</span></h3>
           <ol>
-            <li>In Discord, open <b>Settings</b>, then <b>Themes</b>, and turn on <b>Online Themes</b>.</li>
-            <li>Paste this link into the box and press <b>Add</b>.</li>
+            <li>In <b>Settings</b> &gt; <b>Themes</b>, turn on <b>Enable Online Themes</b>.</li>
+            <li>Paste the link below into <b>Online Themes</b> and choose <b>Add</b>.</li>
+            <li>Turn on MochaCord in the theme list.</li>
           </ol>
           <div class="copy">
             <code id="cord-url">https://raw.githubusercontent.com/DavidHiFi/MochaCord-Theme/main/MochaCord.css</code>
-            <button class="copy__btn" type="button" data-copy="cord-url">Copy</button>
+            <button class="copy__btn" type="button" data-copy="cord-url" hidden>Copy</button>
           </div>
-          <p class="note">Added this way, it updates on its own.</p>
+          <span class="sr-only" role="status" id="copy-status"></span>
+          <p class="note">The theme updates from that link when the file changes.</p>
         </article>
 
         <article class="step" id="install-steam">
@@ -157,7 +221,7 @@
             <li>Download the latest release and unzip it. In the unzipped folder, run <b>install.ps1</b> with <b>-Apply -Configure</b> (the GitHub page shows the exact line).</li>
             <li>Start Steam. <b>Mocha Steam</b> is picked and the desktop fixes plugin is on.</li>
           </ol>
-          <div class="step__actions"><a class="btn btn--primary btn--sm" href="https://github.com/DavidHiFi/MochaSteam/releases/latest">Download the latest release</a><a class="link" href="https://github.com/DavidHiFi/MochaSteam#installation">Full setup guide</a></div>
+          <div class="step__actions"><a class="btn btn--primary btn--sm" href="https://github.com/DavidHiFi/MochaSteam/releases/latest">Download the latest release</a><a class="link" href="https://github.com/DavidHiFi/MochaSteam#install">Full setup guide</a></div>
         </article>
 
         <article class="step" id="install-tidal">
@@ -169,98 +233,6 @@
           </ol>
           <div class="step__actions"><a class="btn btn--primary btn--sm" href="https://github.com/DavidHiFi/MochaTidal/blob/main/MochaTidal.css">Open the theme file</a></div>
         </article>
-
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="projects" aria-labelledby="projects-title">
-    <div class="wrap">
-      <header class="section__head">
-        <h2 id="projects-title">Other projects</h2>
-        <p class="lead">Apps and mods I've made for Windows and for games. All free on GitHub.</p>
-      </header>
-
-      <div class="cards cards--projects">
-        <a class="card card--link" href="https://github.com/DavidHiFi/HaloCord-Sunbird">
-          <div class="card__media card__media--fill"><img src="img/halocord-sunbird-1280.webp" srcset="img/halocord-sunbird-640.webp 640w, img/halocord-sunbird-1280.webp 1280w" sizes="(min-width: 960px) 560px, 92vw" width="1280" height="640" loading="lazy" decoding="async" alt="HaloCord for Sunbird: the Mocha colour swatches beside a list of its Discord plugins"></div>
-          <div class="card__body">
-            <div class="card__title"><h3>HaloCord for Sunbird</h3><span class="tag">Discord plugins</span></div>
-            <p>My Discord plugins, rebuilt in Rust for the Sunbird client: quick copy buttons, a quick mention and a Mocha colour look. In early days.</p>
-            <p class="updated" data-repo="HaloCord-Sunbird" hidden></p>
-            <span class="more">See HaloCord for Sunbird <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span>
-          </div>
-        </a>
-
-        <a class="card card--link" href="https://github.com/DavidHiFi/seamless-workshop">
-          <div class="card__media card__media--fill"><img src="img/windhawk-1200.webp" srcset="img/windhawk-640.webp 640w, img/windhawk-1200.webp 1200w" sizes="(min-width: 960px) 560px, 92vw" width="1200" height="750" loading="lazy" decoding="async" alt="Windhawk's mod list, restyled in Mocha colours"></div>
-          <div class="card__body">
-            <div class="card__title"><h3>Windows 11 mods</h3><span class="tag">Windhawk</span></div>
-            <p>Taskbar, File Explorer, window and Start menu tweaks for Windows 11, including dark delete boxes and a foldable Explorer pane. Bulk Rename handles large batches from the right-click menu. The suite also has an in-game frame rate overlay, a snipper that grabs a region or window and clips and records gameplay, a file unlocker, and a cleaner for Temp and old Recycle Bin items. Windows Optimizer checks storage, privacy, performance and apps, with undo for changes. Seamless Workshop installs the mods, switches off ones you don't use, or copies my setup to another PC.</p>
-            <p class="updated" data-repo="seamless-workshop" hidden></p>
-            <span class="more">See the mods <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span>
-          </div>
-        </a>
-
-        <a class="card card--link" href="https://github.com/DavidHiFi/freedictate">
-          <div class="card__media card__media--fill"><img src="img/freedictate-1000.webp" srcset="img/freedictate-640.webp 640w, img/freedictate-1000.webp 1000w" sizes="(min-width: 960px) 560px, 92vw" width="1000" height="720" loading="lazy" decoding="async" alt="FreeDictate's dictation settings: the Ctrl and Win shortcut, the microphone and a test bar"></div>
-          <div class="card__body">
-            <div class="card__title"><h3>FreeDictate</h3><span class="tag">Windows app</span></div>
-            <p>Talk instead of type in any app. Hold Ctrl and Win, speak, let go, and the words appear. It runs on your own PC, with no account and no limit. No longer updated, but the downloads keep working, and the dictation work now continues in Seamless Dictate, a Windhawk mod in Seamless Workshop.</p>
-            <p class="updated" data-repo="freedictate" hidden></p>
-            <span class="more">See FreeDictate <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span>
-          </div>
-        </a>
-
-        <a class="card card--link" href="https://github.com/DavidHiFi/seamless-download-manager">
-          <div class="card__media card__media--fill"><img src="img/sdm-1024.webp" srcset="img/sdm-640.webp 640w, img/sdm-1024.webp 1024w" sizes="(min-width: 960px) 560px, 92vw" width="1024" height="720" loading="lazy" decoding="async" alt="Seamless Download Manager's download list, with two files downloading and four done"></div>
-          <div class="card__body">
-            <div class="card__title"><h3>Seamless Download Manager</h3><span class="tag">Windows app</span></div>
-            <p>Fast downloads for Windows with its own browser add-on. Finished archives unpack, programs get a virus scan, and it also runs as a Windhawk mod.</p>
-            <p class="updated" data-repo="seamless-download-manager" hidden></p>
-            <span class="more">See the download manager <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span>
-          </div>
-        </a>
-
-        <a class="card card--link" href="https://github.com/DavidHiFi/seamless-music-player">
-          <div class="card__media card__media--fill"><img src="img/smp-preview.png" width="1400" height="754" loading="lazy" decoding="async" alt="Seamless Music Player showing the Songs page, playback bar and blue to mauve waveform"></div>
-          <div class="card__body">
-            <div class="card__title"><h3>Seamless Music Player</h3><span class="tag">Windows app</span></div>
-            <p>A light Windows music player with Soulseek and YouTube search, synced lyrics, playlists and a visualiser.</p>
-            <p class="updated" data-repo="seamless-music-player" hidden></p>
-            <span class="more">See the music player <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span>
-          </div>
-        </a>
-
-        <a class="card card--link" href="https://github.com/DavidHiFi/luatools-collection">
-          <div class="card__media card__media--fill"><img src="img/luatools-collection.svg" width="1280" height="640" loading="lazy" decoding="async" alt="Lua Tools Collection preview with the project name and its Steam collection description"></div>
-          <div class="card__body">
-            <div class="card__title"><h3>Lua Tools Collection</h3><span class="tag">Steam plugin</span></div>
-            <p>A Millennium plugin that groups every game with a Lua Tools script into one Steam collection. It updates itself while Steam runs.</p>
-            <p class="updated" data-repo="luatools-collection" hidden></p>
-            <span class="more">See the collection plugin <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span>
-          </div>
-        </a>
-
-        <a class="card card--link" href="https://github.com/DavidHiFi/Blutac-Launcher">
-          <div class="card__media card__media--fill"><img src="img/blutac-1180.webp" srcset="img/blutac-640.webp 640w, img/blutac-1180.webp 1180w" sizes="(min-width: 960px) 560px, 92vw" width="1180" height="720" loading="lazy" decoding="async" alt="Blutac Launcher's Workshop page, listing Call of Duty mods to install"></div>
-          <div class="card__body">
-            <div class="card__title"><h3>Blutac Launcher</h3><span class="tag">Windows app</span></div>
-            <p>Install, update and launch Call of Duty mods on Plutonium from one window, with LAN play built in.</p>
-            <p class="updated" data-repo="Blutac-Launcher" hidden></p>
-            <span class="more">See the launcher <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span>
-          </div>
-        </a>
-
-        <a class="card card--link" href="https://github.com/DavidHiFi/T6-QoL">
-          <div class="card__media card__media--fill"><img src="img/qol-1200.webp" srcset="img/qol-640.webp 640w, img/qol-1200.webp 1200w" sizes="(min-width: 960px) 560px, 92vw" width="1200" height="675" loading="lazy" decoding="async" alt="Quality Of Life cover art for Black Ops II Zombies"></div>
-          <div class="card__body">
-            <div class="card__title"><h3>Quality Of Life</h3><span class="tag">Game mod</span></div>
-            <p>Black Ops II Zombies with almost every weapon in the Mystery Box, four unreleased wonder weapons and a settings menu in the game. No longer maintained, but the downloads still run on Plutonium.</p>
-            <p class="updated" data-repo="T6-QoL" hidden></p>
-            <span class="more">See the mod <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span>
-          </div>
-        </a>
       </div>
     </div>
   </section>
@@ -271,11 +243,8 @@
         <h2 id="questions-title">Questions</h2>
       </header>
       <dl class="faq__list">
-        <div><dt>Do the themes cost anything?</dt><dd>No. Everything here is free and open on GitHub. Ko-fi is there if you want to say thanks.</dd></div>
-        <div><dt>Does MochaCord work in the normal Discord app?</dt><dd>Not on its own. Discord has no theme setting, so you need a free add-on: TestCord, Vencord or Equicord.</dd></div>
-        <div><dt>Do they work on Mac or Linux?</dt><dd>They should work wherever their add-on runs, but I only test on Windows.</dd></div>
-        <div><dt>How do I get updates?</dt><dd>MochaCord updates itself if you added it by link. For MochaSteam and MochaTidal, grab the latest files from GitHub.</dd></div>
-        <div><dt>Something looks broken. What now?</dt><dd>Open an issue on that theme's GitHub page: <a class="link" href="https://github.com/DavidHiFi/MochaCord-Theme/issues">MochaCord</a>, <a class="link" href="https://github.com/DavidHiFi/MochaSteam/issues">MochaSteam</a> or <a class="link" href="https://github.com/DavidHiFi/MochaTidal/issues">MochaTidal</a>. A screenshot helps a lot.</dd></div>
+        <div><dt>Which Discord project do I need?</dt><dd>HaloCord Phoenix adds plugins and themes to Discord Phoenix. MochaCord is a theme for Discord with TestCord, Vencord or Equicord.</dd></div>
+        <div><dt>Where do I get help?</dt><dd>Use the Issues tab on the project’s GitHub page or <a class="link" href="https://discord.gg/PETWgTfS9x">join the HaloCord Discord server</a>.</dd></div>
       </dl>
     </div>
   </section>
@@ -286,12 +255,7 @@
         <img class="about__pic" src="img/avatar.webp" width="96" height="96" loading="lazy" decoding="async" alt="DavidHiFi's profile picture, a silhouette against a blue and purple sky">
         <div>
           <h2 id="about-title">About</h2>
-          <p>I'm DavidHiFi. I make these for my own Windows PC and share them for free. I use the themes every day, so I notice quickly when an app update breaks one.</p>
-          <p class="about__facts">On GitHub since 2022 &middot; <a class="link" href="https://github.com/DavidHiFi">See all my projects</a></p>
-          <div class="about__support">
-            <p>If a theme made your desktop nicer, you can buy me a coffee.</p>
-            <a class="btn btn--primary btn--sm" href="https://ko-fi.com/davidhifi">Support me on Ko-fi</a>
-          </div>
+          <p>I’m DavidHiFi. I share the mods and tools I build for my desktop and the games I play.</p>
         </div>
       </div>
     </div>

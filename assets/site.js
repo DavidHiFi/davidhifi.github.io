@@ -13,23 +13,42 @@
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
   };
+  nav.classList.add('is-ready');
   toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
   links.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
-  addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
+  addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
 
   document.querySelectorAll('[data-copy]').forEach((btn) => {
+    const source = document.getElementById(btn.dataset.copy);
+    const status = document.getElementById('copy-status');
+    let resetTimer;
+    btn.hidden = false;
+
     btn.addEventListener('click', async () => {
-      const text = document.getElementById(btn.dataset.copy).textContent.trim();
+      const text = source.textContent.trim();
       let done = true;
       try { await navigator.clipboard.writeText(text); } catch {
+        const selection = getSelection();
         const range = document.createRange();
-        range.selectNodeContents(document.getElementById(btn.dataset.copy));
-        getSelection().removeAllRanges(); getSelection().addRange(range);
+        range.selectNodeContents(source);
+        selection.removeAllRanges();
+        selection.addRange(range);
         try { done = document.execCommand('copy'); } catch { done = false; }
+        if (done) selection.removeAllRanges();
       }
-      btn.textContent = done ? 'Copied' : 'Press Ctrl+C';
+      clearTimeout(resetTimer);
+      btn.textContent = done ? 'Copied' : 'Copy manually';
+      status.textContent = done ? 'Theme link copied.' : 'Select and copy the theme link manually.';
       btn.classList.toggle('is-done', done);
-      setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('is-done'); }, 1800);
+      resetTimer = setTimeout(() => {
+        btn.textContent = 'Copy';
+        btn.classList.remove('is-done');
+      }, 1800);
     });
   });
 

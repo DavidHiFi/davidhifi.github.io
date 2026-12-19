@@ -2,7 +2,7 @@
 
 # DavidHiFi
 
-**The source of davidhifi.github.io, the home page for my Catppuccin Mocha themes and Windows projects.**
+**My Discord mods, dark themes, Windows apps and game tools, all in one place.**
 
 <h6>
   <a href="https://davidhifi.github.io">The site</a>
@@ -24,14 +24,14 @@
 
 <br><br>
 
-<p>One page with every theme, how to install it, and links to the rest of my work. Plain HTML, CSS and JavaScript, served by GitHub Pages with no build step.</p>
+<p>The site links to each project and includes screenshots and theme setup guides.</p>
 
 <a href="#run-a-copy"><img src="https://img.shields.io/badge/install-run%20your%20own%20copy-a6e3a1?style=for-the-badge&colorA=313244&logo=github&logoColor=cdd6f4" alt="Install: run your own copy" height="40"></a>
-<a href="https://discord.gg/PETWgTfS9x"><img src="https://img.shields.io/badge/join%20the%20discord-Davey%20Jones'%20Locker-b4befe?style=for-the-badge&colorA=313244&logo=discord&logoColor=cdd6f4" alt="Join the Discord server" height="40"></a>
+<a href="https://discord.gg/PETWgTfS9x"><img src="https://img.shields.io/badge/join%20the%20discord-HaloCord-b4befe?style=for-the-badge&colorA=313244&logo=discord&logoColor=cdd6f4" alt="Join the Discord server" height="40"></a>
 
 <br><br>
 
-<img src="share.jpg" alt="The DavidHiFi site: a dark blue and purple page showing the MochaCord theme for Discord" width="100%">
+<img src="share.jpg" alt="The DavidHiFi portfolio showing HaloCord Phoenix and its Windows Setup" width="100%">
 
 </div>
 
@@ -49,10 +49,10 @@ To run a copy on your own PC:
 
 - MochaCord, MochaSteam and MochaTidal, each with a picture and install steps.
 - A copy button for the MochaCord link.
-- HaloCord for Sunbird, the Windows 11 mods, FreeDictate and my other projects.
+- HaloCord Phoenix, Windows tools and game projects grouped by what they do.
 - Each card shows when its repo last changed, read from GitHub on every visit.
-- One HTML page, one stylesheet and one small script. No framework and no build step.
-- Fonts and pictures come from this repo; the only outside request is GitHub.
+- Plain HTML, CSS and JavaScript, served by GitHub Pages.
+- The site serves its fonts and pictures locally.
 - Laid out for phone, tablet and desktop, with keyboard focus and reduced motion respected.
 
 ## Contributing
