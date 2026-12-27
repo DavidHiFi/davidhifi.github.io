@@ -46,10 +46,11 @@ To run a copy on your own PC:
 
 ## Features
 
-- MochaCord, MochaSteam and MochaTidal, each with a picture and install steps.
+- MochaCord, MochaSteam, MochaTidal and MochaGlass, each with setup instructions.
 - A copy button for the MochaCord link.
 - HaloCord Phoenix, Windows tools and game projects grouped by what they do.
-- Each card shows when its repo last changed, read from GitHub on every visit.
+- Open any project picture for a larger view. Earlier projects have their own section.
+- Each active project shows the date of its last push to GitHub when that information is available.
 - Plain HTML, CSS and JavaScript, served by GitHub Pages.
 - The site serves its fonts and pictures locally.
 - Laid out for phone, tablet and desktop, with keyboard focus and reduced motion respected.
@@ -101,7 +102,7 @@ Built on [GitHub Pages](https://pages.github.com), with plain HTML, CSS and Java
 
 Most of this site's code was written with AI coding agents (Claude Code, Codex and OpenCode), with me steering. The themes and the screenshots of them are my own work.
 
-The site sets no cookies and has no tracking. Your browser asks GitHub for each repo's last update date, and the answer is kept only for that visit.
+The site sets no cookies and has no tracking. Your browser asks GitHub for the latest project dates when you visit and checks again after an hour while the page is visible. It keeps the dates in that tab until you close it.
 
 <div align="center">
 

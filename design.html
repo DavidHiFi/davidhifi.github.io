@@ -16,8 +16,8 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/ibm-plex-sans.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/fira-code.woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=portfolio-20261220">
-<script src="assets/site.js?v=portfolio-20261220" defer></script>
+<link rel="stylesheet" href="assets/site.css?v=gallery-20261227">
+<script src="assets/site.js?v=gallery-20261227" defer></script>
 <style>
 /* design page only */
 .rules { display: grid; gap: 14px; }
@@ -40,7 +40,6 @@
 .type-demo .t4 { font: 400 14px/1.5 var(--body); color: var(--sub0); }
 .motion-demo { display: flex; flex-wrap: wrap; gap: 12px; }
 .chip { padding: 8px 14px; border: 2px solid var(--s1); border-radius: 999px; font: 500 13px/1 var(--display); color: var(--sub1); background: var(--s0); }
-.chip:hover { border-color: transparent; background: linear-gradient(var(--s0), var(--s0)) padding-box, var(--grad) border-box; }
 .design-hero { text-align: center; }
 .design-hero h1 { font-size: clamp(34px, 5vw, 62px); max-width: 24ch; margin-inline: auto; text-wrap: balance; }
 .design-hero .lead { margin: 22px auto 0; }
@@ -56,15 +55,15 @@
     <a class="logo" href="index.html" aria-label="DavidHiFi, back to the home page"><span class="logo__mark" aria-hidden="true"></span>DavidHiFi</a>
     <nav class="nav__links" id="nav-links" aria-label="Main">
       <a href="#palette">Palette</a>
-      <a href="#edges">Edges</a>
+      <a href="#edges">Borders</a>
       <a href="#glass">Glass</a>
-      <a href="#motion">Motion</a>
-      <a href="#rules">Using the look</a>
+      <a href="#motion">Animation</a>
+      <a href="#rules">How I use it</a>
     </nav>
     <div class="nav__end">
       <a class="icon-link" href="https://github.com/DavidHiFi" aria-label="DavidHiFi on GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.88.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.83-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
       <a class="btn btn--ghost btn--sm" href="index.html">All projects</a>
-      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span></button>
+      <button class="nav__toggle edge" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span><span></span></button>
     </div>
   </div>
 </header>
@@ -73,9 +72,9 @@
   <section class="hero design-hero" id="top">
     <div class="wrap hero__text">
       <h1>Colours and design</h1>
-      <p class="lead">I use Catppuccin Mocha colours in my themes and Windows apps. Here are the colours, fonts and settings I use.</p>
+      <p class="lead">I use the same dark colours, rounded corners and blue highlights in my themes and Windows apps.</p>
       <div class="actions">
-        <a class="btn btn--primary" href="#rules">Use this look</a>
+        <a class="btn btn--primary" href="#palette">See the colours</a>
         <a class="btn btn--ghost" href="index.html">See the projects</a>
       </div>
     </div>
@@ -84,8 +83,8 @@
   <section class="section" id="palette" aria-labelledby="palette-title">
     <div class="wrap">
       <header class="section__head">
-        <h2 id="palette-title">One palette, everywhere</h2>
-        <p class="lead">Catppuccin Mocha, with blue as the main accent and mauve for anything active. Nothing outside these swatches ships unless it carries meaning, like a red error.</p>
+        <h2 id="palette-title">Catppuccin Mocha</h2>
+        <p class="lead">Blue marks links and buttons. I use mauve for the current selection, green for success and red for errors.</p>
       </header>
       <ul class="swatches swatches--full" aria-label="The main Mocha colours">
         <li style="--c:#11111b"><span>Crust</span></li>
@@ -106,8 +105,8 @@
       <div class="type-demo" style="margin-top:40px">
         <div class="t1">Fira Code for headings and numbers</div>
         <div class="t2">12,345 files &middot; 98.7 MB &middot; 3:42</div>
-        <div class="t3">IBM Plex Sans for body text. Boxes grow to fit longer text at the same size.</div>
-        <div class="t4">Numbers that tick line up in columns, and headings never leave one word alone. Fira Code for everything we draw; IBM Plex Sans only for long reading like this page.</div>
+        <div class="t3">IBM Plex Sans for longer text</div>
+        <div class="t4">Fira Code gives each digit the same width, so a changing number stays lined up. I use IBM Plex Sans for paragraphs like this one.</div>
       </div>
     </div>
   </section>
@@ -116,11 +115,11 @@
     <div class="wrap">
       <header class="section__head">
         <h2 id="edges-title">Borders</h2>
-        <p class="lead">Everything you can click or drag rests on a quiet grey edge. Point at it, and the same edge turns blue to mauve. Fills never change on hover and edges keep their width, so nothing jumps.</p>
+        <p class="lead">Move the pointer over a button to see its grey border turn blue and mauve.</p>
       </header>
       <div class="demo-row">
         <div class="demo">
-          <div class="edge-rest" role="img" aria-label="A resting edge, two pixels of quiet grey"></div>
+          <div class="edge-rest" role="img" aria-label="A resting edge, two pixels of grey"></div>
           <small>Grey border at rest</small>
         </div>
         <div class="demo">
@@ -129,10 +128,10 @@
         </div>
         <div class="demo">
           <a class="btn btn--ghost" href="#palette">See the colours</a>
-          <small>Same rule, on a control</small>
+          <small>Try it on this button</small>
         </div>
       </div>
-      <p class="lead" style="margin-top:24px">Use one border around each card, button and tag. The border keeps the same width when you hover.</p>
+      <p class="lead" style="margin-top:24px">The border stays two pixels wide so the button stays put.</p>
     </div>
   </section>
 
@@ -140,19 +139,19 @@
     <div class="wrap">
       <header class="section__head">
         <h2 id="glass-title">Frosted glass</h2>
-        <p class="lead">Frosted glass softens what sits behind a panel. When an app cannot blur the background, the panel uses a solid dark colour.</p>
+        <p class="lead">Blur softens the colours behind a panel. Apps that don’t support blur use a solid background.</p>
       </header>
       <div class="demo-row demo-row--glass">
         <div class="demo" style="background: linear-gradient(135deg, rgb(137 180 250 / .35), rgb(203 166 247 / .35)), var(--crust)">
-          <div class="glass-demo">Frosted panel over busy colour</div>
+          <div class="glass-demo">With blur</div>
           <small>Frosted panel with a dark tint</small>
         </div>
         <div class="demo">
-          <div class="glass-demo" style="background: rgb(24 24 37 / 1); backdrop-filter: none; -webkit-backdrop-filter: none;">Solid fallback</div>
+          <div class="glass-demo" style="background: rgb(24 24 37 / 1); backdrop-filter: none; -webkit-backdrop-filter: none;">Without blur</div>
           <small>Solid colour without blur</small>
         </div>
       </div>
-      <p class="lead" style="margin-top:24px">Menus, notifications and dialogs use the same dark glass. The window and title bar share one finish. Submenus stay open while you move into them, and actions you can reverse offer Undo.</p>
+      <p class="lead" style="margin-top:24px">I use a dark tint so you can read the text even when there’s a bright window behind it.</p>
     </div>
   </section>
 
@@ -160,13 +159,13 @@
     <div class="wrap">
       <header class="section__head">
         <h2 id="motion-title">Animation choices</h2>
-        <p class="lead">Where an app has motion settings, you can choose an effect, change its speed or turn it off.</p>
+        <p class="lead">In apps with animation settings, you can pick an effect and adjust the speed.</p>
       </header>
       <div class="motion-demo">
-        <span class="chip">Fade + slide (default)</span>
-        <span class="chip">Pure fade</span>
-        <span class="chip">Pop scale + fade</span>
-        <span class="chip">Slide only</span>
+        <span class="chip">Fade and slide</span>
+        <span class="chip">Fade</span>
+        <span class="chip">Grow and fade</span>
+        <span class="chip">Slide</span>
         <span class="chip">Off</span>
       </div>
       <p class="lead" style="margin-top:24px">This site keeps animations short and follows the reduced motion setting on your device.</p>
@@ -177,7 +176,7 @@
     <div class="wrap">
       <header class="section__head">
         <h2 id="settings-title">Settings windows</h2>
-        <p class="lead">Settings pages use back and forward buttons, and their columns fit the window. Changes that delete or reset something take a separate press.</p>
+        <p class="lead">I put Back and Forward near the top of the window. Settings move into fewer columns as the window narrows.</p>
       </header>
     </div>
   </section>
@@ -185,21 +184,17 @@
   <section class="section" id="rules" aria-labelledby="rules-title">
     <div class="wrap">
       <header class="section__head">
-        <h2 id="rules-title">Using the look</h2>
-        <p class="lead">How I use these colours and styles in my apps and themes.</p>
+        <h2 id="rules-title">How I use it</h2>
       </header>
       <div class="rules">
-        <div class="rule"><h3>Match the whole app</h3><p>Use the same colours and corners in menus, tooltips and scrollbars.</p></div>
-        <div class="rule"><h3>Keep the dark colours</h3><p>The themes stay dark when Windows switches to light mode.</p></div>
-        <div class="rule"><h3>Match the controls</h3><p>Buttons, icons and window corners use the same style as the rest of the app.</p></div>
-        <div class="rule"><h3>Keep controls familiar</h3><p>Remember settings, keep keyboard and right-click controls working and explain errors in plain words.</p></div>
-        <div class="rule"><h3>Check in the app</h3><p>Test how menus, buttons and settings look and work before publishing.</p></div>
-        <div class="rule"><h3>Use the source</h3><p>The themes and apps on this site are free to browse on GitHub.</p></div>
+        <div class="rule"><h3>Menus and tooltips</h3><p>I carry the window colours and rounded corners into menus, tooltips and scrollbars.</p></div>
+        <div class="rule"><h3>Light mode</h3><p>The themes stay dark even if you switch Windows to light mode.</p></div>
+        <div class="rule"><h3>Keyboard and mouse</h3><p>I keep keyboard shortcuts and right-click menus where you’d expect them.</p></div>
       </div>
       <div class="palette" style="margin-top:40px">
         <div>
           <h3>Use this look yourself</h3>
-          <p>Every theme on <a class="link" href="index.html">the themes page</a> follows this system, and each one's GitHub page has the files and the setup steps.</p>
+          <p>Choose a <a class="link" href="index.html#themes">theme for your app</a> to see a preview and setup instructions.</p>
         </div>
         <ul class="swatches" aria-label="The main Mocha colours">
           <li style="--c:#11111b"><span>Crust</span></li>
@@ -218,7 +213,7 @@
         <div>
           <h2 id="about-title">About</h2>
           <p>I’m DavidHiFi. These are the colours and styles I use for my own desktop and the projects I share.</p>
-          <p class="about__facts">On GitHub since 2022 &middot; <a class="link" href="index.html">See the projects</a></p>
+          <p class="about__facts"><a class="link" href="index.html">See the projects</a></p>
         </div>
       </div>
     </div>

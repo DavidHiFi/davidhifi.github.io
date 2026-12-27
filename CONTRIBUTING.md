@@ -19,7 +19,8 @@ Open an issue that says what you would change and why. A screenshot or a mock-up
 1. Fork the repo and create a branch from `main`.
 2. Run the site locally with `python -m http.server 8000` and open `http://localhost:8000`.
 3. Check your change at phone, tablet and desktop widths, and make sure nothing scrolls sideways.
-4. Keep each pull request to one change, and say in the description how you tested it.
+4. Run `python .github/check-portfolio.py` to check preview files, project links and section links. Open each new preview and check it at phone and desktop widths. Keep the original picture link, thumbnail, description and dimensions together.
+5. Keep each pull request to one change, and say in the description how you tested it.
 
 Keep it plain: no framework, no build step and no files loaded from other sites. Colours come from the Catppuccin Mocha variables at the top of the stylesheet.
 
