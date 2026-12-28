@@ -50,7 +50,7 @@ To run a copy on your own PC:
 - A copy button for the MochaCord link.
 - HaloCord Phoenix, Windows tools and game projects grouped by what they do.
 - Open any project picture for a larger view. Earlier projects have their own section.
-- Each active project shows the date of its last push to GitHub when that information is available.
+- Active projects show the latest GitHub push date when available.
 - Plain HTML, CSS and JavaScript, served by GitHub Pages.
 - The site serves its fonts and pictures locally.
 - Laid out for phone, tablet and desktop, with keyboard focus and reduced motion respected.
