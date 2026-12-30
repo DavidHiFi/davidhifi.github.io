@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <title>Lua Tools Collection</title>
+  <defs>
+    <radialGradient id="sky" cx=".5" cy=".35" r=".7">
+      <stop stop-color="#53588b"/><stop offset="1" stop-color="#19192c"/>
+    </radialGradient>
+    <linearGradient id="ice" x2=".2" y2="1">
+      <stop stop-color="#145389"/><stop offset=".6" stop-color="#82d9db"/><stop offset="1" stop-color="#def9df"/>
+    </linearGradient>
+    <linearGradient id="sunset" x2="0" y2="1">
+      <stop stop-color="#523978"/><stop offset=".47" stop-color="#f27f83"/><stop offset=".72" stop-color="#fac88d"/><stop offset="1" stop-color="#d94d83"/>
+    </linearGradient>
+    <linearGradient id="space" x2="0" y2="1">
+      <stop stop-color="#252456"/><stop offset=".6" stop-color="#7362bd"/><stop offset="1" stop-color="#e19dcf"/>
+    </linearGradient>
+    <linearGradient id="planet" x2=".8" y2="1">
+      <stop stop-color="#f2cdff"/><stop offset=".55" stop-color="#9e9bf5"/><stop offset="1" stop-color="#3e3f8e"/>
+    </linearGradient>
+    <linearGradient id="folder" x2=".72" y2="1">
+      <stop stop-color="#a6c6ff"/><stop offset=".48" stop-color="#8eacfa"/><stop offset="1" stop-color="#b398ef"/>
+    </linearGradient>
+    <clipPath id="box"><rect width="265" height="370" rx="19"/></clipPath>
+    <rect id="edge" width="265" height="370" rx="19" fill="none" stroke="#e5d9ff" stroke-opacity=".6" stroke-width="4"/>
+    <path id="star" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11" fill="#eff4ff"/>
+    <path id="tree" d="M0 0l-10 32 5-3-13 32 9-5-15 31h48L9 56l8 5L5 29l5 3z" fill="#173052"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1280v720H0z"/>
+  <ellipse cx="640" cy="625" rx="389" ry="33" fill="#111127" opacity=".65"/>
+  <path fill="#6469c0" stroke="#b4befe" stroke-width="6" d="M283 505V259q0-25 28-25h170q13 0 24 13l41 37h422q29 0 29 29v198z"/>
+  <g transform="translate(265 190) rotate(-14 130 185)">
+    <g clip-path="url(#box)">
+      <path fill="url(#ice)" d="M0 0h265v370H0z"/>
+      <circle cx="95" cy="115" r="48" fill="#e5f7e4"/>
+      <path fill="#478eb3" d="M0 167l42-27 49 64 69-99 20 17 37-56 48 34v270H0z"/>
+      <path fill="#daf4ff" d="M91 204l69-99 20 17 37-56 48 34v17l-42-32-31 67-28-21-19 37-4-14z"/>
+      <path fill="#26668c" d="M0 177l32 15 36 40 74-47 30 5 69-72 24 29v224H0z"/>
+      <use href="#tree" x="76" y="195"/><use href="#tree" x="124" y="181"/>
+      <use href="#tree" transform="translate(25 129) scale(1.8)"/>
+      <path fill="#173052" d="M0 240l265-20v150H0z"/>
+    </g>
+    <use href="#edge"/>
+  </g>
+  <g transform="translate(742 186) rotate(14 130 185)">
+    <g clip-path="url(#box)">
+      <path fill="url(#sunset)" d="M0 0h265v370H0z"/>
+      <circle cx="158" cy="126" r="64" fill="#ffe6b4"/>
+      <path fill="#fdbea0" d="M0 140h265v7H0zm0 17h265v10H0zm0 20h265v11H0z"/>
+      <path fill="#8e4b87" d="M0 167l51-28 39 23 43 36 54-12 50-35 28 4v215H0z"/>
+      <path fill="#452e6b" d="M0 180l85 29 83-3 97-42v206H0z"/>
+      <path fill="#291e50" d="M0 189h68v-22h13v26h12v-45h31v56h22v-16h17v-23h15v20h12v-65h11v-19h4v19h10v36h17v-22h33v236H0z"/>
+      <path fill="#ffbcaf" d="M197 128h7v17h-7zm0 25h7v8h-7zm-98 4h10v4H99zm0 12h10v4H99zm0 12h10v4H99z"/>
+    </g>
+    <use href="#edge"/>
+  </g>
+  <g transform="translate(493 74) scale(1.11)">
+    <g clip-path="url(#box)">
+      <path fill="url(#space)" d="M0 0h265v370H0z"/>
+      <use href="#star" x="42" y="68"/><use href="#star" x="208" y="185"/><use href="#star" x="181" y="40"/>
+      <path stroke="#fcfaff" stroke-width="4" stroke-linecap="round" d="M38 132h1m41-94h1m26 172h1m-44-10h1m174-80h1m-16 105h1m-92-165h1"/>
+      <circle cx="136" cy="129" r="61" fill="url(#planet)"/>
+      <path fill="none" stroke="#fde0fa" stroke-width="7" d="M193 103c63-15 38 9-44 44S-11 189 76 143"/>
+      <circle cx="219" cy="69" r="10" fill="#c7dcff"/>
+      <path fill="#433975" d="M0 238l94-21 48 18 51-12 73-28v175H0z"/>
+      <path fill="#292554" d="M0 219l81 19 49 31 82-20 53-31v152H0z"/>
+    </g>
+    <use href="#edge"/>
+  </g>
+  <path fill="#292550" opacity=".52" d="M232 372h796l-28 199H280z"/>
+  <path fill="url(#folder)" stroke="#c6d6ff" stroke-width="6" d="M260 358h760q33 0 26 34l-40 200q-7 32-42 32H316q-35 0-42-32l-40-200q-7-34 26-34z"/>
+  <path d="M260 371h760" stroke="#eeeaff" stroke-width="5" opacity=".44"/>
+  <g transform="translate(640 493)" fill="#282657">
+    <path fill-rule="evenodd" d="M-90 43l11-63q7-39 46-39h66q39 0 46 39l11 63q4 25-22 25-12 0-40-37h-56q-28 37-40 37-26 0-22-25zm41-68v15h-15V4h15v15h14V4h15v-14h-15v-15z"/>
+    <g fill="#abb0fb"><circle cx="32" cy="2" r="10"/><circle cx="55" cy="-16" r="10"/></g>
+  </g>
+</svg>

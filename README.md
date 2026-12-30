@@ -30,7 +30,7 @@
 
 <br><br>
 
-<img src="share.jpg" alt="The DavidHiFi portfolio showing HaloCord Phoenix and its Windows Setup" width="100%">
+<img src="share.jpg" alt="The DavidHiFi portfolio featuring HaloCord for Discord Phoenix" width="100%">
 
 </div>
 
@@ -46,11 +46,10 @@ To run a copy on your own PC:
 
 ## Features
 
-- MochaCord, MochaSteam, MochaTidal and MochaGlass, each with setup instructions.
-- A copy button for the MochaCord link.
-- HaloCord Phoenix, Windows tools and game projects grouped by what they do.
-- Open any project picture for a larger view. Earlier projects have their own section.
-- Active projects show the latest GitHub push date when available.
+- Setup guides for MochaSteam, MochaTidal and MochaGlass.
+- HaloCord for Discord Phoenix, Windows apps and game mods.
+- Open a picture to zoom in. HaloCord and Lua Tools Collection use illustrated covers. The other previews come from the projects.
+- Active projects show the latest GitHub push date when available. Older work stays in its category with a note when updates stop.
 - Plain HTML, CSS and JavaScript, served by GitHub Pages.
 - The site serves its fonts and pictures locally.
 - Laid out for phone, tablet and desktop, with keyboard focus and reduced motion respected.
@@ -98,9 +97,11 @@ Built on [GitHub Pages](https://pages.github.com), with plain HTML, CSS and Java
 
 > Missing or wrong credit? [Open an issue](https://github.com/DavidHiFi/davidhifi.github.io/issues/new) and I'll fix it.
 
+The HaloCord cover uses the Discord mark from HaloCord’s server list. The MochaGlass thumbnail pairs the T3 Code theme icon with a close-up of its settings. Open any screenshot to see the full view.
+
 ## Disclaimers
 
-Most of this site's code was written with AI coding agents (Claude Code, Codex and OpenCode), with me steering. The themes and the screenshots of them are my own work.
+Most of this site's code was written with AI coding agents (Claude Code, Codex and OpenCode), with me steering. The themes and their screenshots are my own work.
 
 The site sets no cookies and has no tracking. Your browser asks GitHub for the latest project dates when you visit and checks again after an hour while the page is visible. It keeps the dates in that tab until you close it.
 

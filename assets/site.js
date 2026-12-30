@@ -12,7 +12,10 @@
     links.classList.toggle('is-open', open);
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-    if (open) links.querySelector('a').focus({ preventScroll: true });
+    if (open) {
+      links.scrollTop = 0;
+      links.querySelector('a').focus({ preventScroll: true });
+    }
   };
   nav.classList.add('is-ready');
   toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
@@ -34,53 +37,52 @@
 
   const viewer = document.querySelector('.viewer');
   if (viewer?.showModal) {
-    const image = new Image();
-    viewer.append(image);
-    document.querySelectorAll('.preview').forEach((link) => {
+    const stage = viewer.querySelector('.viewer__stage');
+    const zoom = viewer.querySelector('.viewer__zoom');
+
+    function setZoom(enlarge, x = 0.5, y = 0.5) {
+      viewer.classList.toggle('is-zoomed', enlarge);
+      zoom.textContent = enlarge ? 'Fit' : 'Zoom in';
+      stage.scrollLeft = enlarge ? x * stage.scrollWidth - stage.clientWidth / 2 : 0;
+      stage.scrollTop = enlarge ? y * stage.scrollHeight - stage.clientHeight / 2 : 0;
+    }
+
+    for (const link of document.querySelectorAll('.preview')) {
+      link.setAttribute('aria-haspopup', 'dialog');
       link.addEventListener('click', (event) => {
         if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
         const title = link.closest('.card, .feature').querySelector('h2, h3');
+        const thumb = link.querySelector('img');
+        const image = new Image(Number(thumb.getAttribute('width')), Number(thumb.getAttribute('height')));
+        image.alt = thumb.alt;
+        image.addEventListener('error', () => {
+          if (!stage.contains(image)) return;
+          const message = document.createElement('p');
+          message.textContent = 'This picture couldn’t load. Close it and try again.';
+          stage.replaceChildren(message);
+          zoom.disabled = true;
+        });
         viewer.querySelector('h2').textContent = title.textContent;
-        image.alt = link.querySelector('img').alt;
+        viewer.style.setProperty('--picture-width', image.width + 'px');
         image.src = link.href;
-        image.width = Number(link.querySelector('img').getAttribute('width'));
+        stage.replaceChildren(image);
+        zoom.disabled = false;
+        setZoom(false);
         viewer.showModal();
       });
+    }
+    zoom.addEventListener('click', () => setZoom(!viewer.classList.contains('is-zoomed')));
+    stage.addEventListener('click', (event) => {
+      if (event.target.tagName !== 'IMG') return;
+      const bounds = event.target.getBoundingClientRect();
+      setZoom(!viewer.classList.contains('is-zoomed'),
+        (event.clientX - bounds.left) / bounds.width, (event.clientY - bounds.top) / bounds.height);
     });
     viewer.addEventListener('click', (event) => {
-      if (event.target === viewer) viewer.close();
+      if (event.target === viewer || event.target === stage) viewer.close();
     });
   }
-
-  document.querySelectorAll('[data-copy]').forEach((btn) => {
-    const source = document.getElementById(btn.dataset.copy);
-    const status = document.getElementById('copy-status');
-    let resetTimer;
-    btn.hidden = false;
-
-    btn.addEventListener('click', async () => {
-      const text = source.textContent.trim();
-      let done = true;
-      try { await navigator.clipboard.writeText(text); } catch {
-        const selection = getSelection();
-        const range = document.createRange();
-        range.selectNodeContents(source);
-        selection.removeAllRanges();
-        selection.addRange(range);
-        try { done = document.execCommand('copy'); } catch { done = false; }
-        if (done) selection.removeAllRanges();
-      }
-      clearTimeout(resetTimer);
-      btn.textContent = done ? 'Copied' : 'Copy manually';
-      status.textContent = done ? 'Theme link copied.' : 'Select and copy the theme link manually.';
-      btn.classList.toggle('is-done', done);
-      resetTimer = setTimeout(() => {
-        btn.textContent = 'Copy';
-        btn.classList.remove('is-done');
-      }, 1800);
-    });
-  });
 
   // Keep one small cache per tab. Recheck when a long-running tab comes back.
   const dates = document.querySelectorAll('[data-repo]');
