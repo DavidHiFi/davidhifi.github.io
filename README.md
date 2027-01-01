@@ -46,7 +46,7 @@ To run a copy on your own PC:
 
 ## Features
 
-- Setup guides for MochaSteam, MochaTidal and MochaGlass.
+- Setup guides for MochaSteam and MochaTidal.
 - HaloCord for Discord Phoenix, Windows apps and game mods.
 - Open a picture to zoom in. HaloCord and Lua Tools Collection use illustrated covers. The other previews come from the projects.
 - Active projects show the latest GitHub push date when available. Older work stays in its category with a note when updates stop.
@@ -97,7 +97,7 @@ Built on [GitHub Pages](https://pages.github.com), with plain HTML, CSS and Java
 
 > Missing or wrong credit? [Open an issue](https://github.com/DavidHiFi/davidhifi.github.io/issues/new) and I'll fix it.
 
-The HaloCord cover uses the Discord mark from HaloCord’s server list. The MochaGlass thumbnail pairs the T3 Code theme icon with a close-up of its settings. Open any screenshot to see the full view.
+The HaloCord cover uses the Discord mark from HaloCord’s server list. Open any screenshot to see the full view.
 
 ## Disclaimers
 
